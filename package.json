@@ -1,0 +1,20 @@
+{
+  "name": "transactional-outbox-starter",
+  "version": "1.0.0",
+  "description": "Minimal Transactional Outbox Pattern starter (Node.js + TypeScript + PostgreSQL + Kafka)",
+  "scripts": {
+    "order": "tsx src/order-service.ts",
+    "relay": "tsx src/relay.ts",
+    "consumer": "tsx src/consumer.ts"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
